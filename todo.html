@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List Sederhana</title>
+  <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>To-Do List</h1>
+    <div class="input-group">
+      <input type="text" id="taskInput" placeholder="Tulis tugas...">
+      <button onclick="addTask()">Tambah</button> 
+      <!-- tombol untuk menambahkan tugas baru (dijalankan dengan fungsi js) -->
+    </div>
+    <ul id="taskList"></ul>
+    <!-- tempat menampilkan daftartugas sebgai <li> -->
+  </div>
+
+  <script src="todo.js"></script>
+</body>
+</html>
